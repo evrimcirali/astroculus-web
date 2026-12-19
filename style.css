@@ -1,0 +1,77 @@
+/* Astroculus — ortak stil. Gece paleti her iki temada da sabit. */
+:root{color-scheme:dark;--bg:#080b22;--panel:#10163a;--panel2:#18204e;--ink:#f4f1ea;--muted:#b4b6d3;--line:#283166;--accent:#e6bd5c;--sea:#8fd3c7;--gold:#f0d28c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Marcellus",Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:21px}
+p{margin:0}
+a{color:var(--sea)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Üst menü */
+.top{position:sticky;top:0;z-index:10;background:rgba(8,11,34,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:"Marcellus",serif;font-size:22px;letter-spacing:.04em}
+.logo img{width:38px;height:38px;flex:none;border-radius:50%}
+.top nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-inline-start:auto}
+.top nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:10px 0}
+.top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
+
+/* Düğmeler */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 20px;border-radius:14px;font-weight:600;text-decoration:none;font-size:16px;border:1px solid transparent}
+.btn.main{background:var(--accent);color:#24110b}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:var(--panel)}
+.btn small{display:block;font-weight:500;font-size:12px;opacity:.8;line-height:1.1}
+.btn span{line-height:1.2}
+
+/* Alt bilgi */
+footer{border-top:1px solid var(--line);margin-top:0;background:#05071a}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;padding-block:44px}
+footer h4{font:600 14px "Figtree",sans-serif;color:var(--gold);margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{color:var(--muted);text-decoration:none;font-size:15px}
+footer a:hover{color:var(--ink)}
+footer .copy{grid-column:1/-1;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+
+/* Metin sayfaları (gizlilik, koşullar vb.) */
+.doc{padding-block:48px 80px}
+.doc .wrap{max-width:820px}
+.doc h1{margin-bottom:10px}
+.doc .meta{color:var(--muted);font-size:15px;margin-bottom:28px}
+.doc h2{font-size:26px;margin:40px 0 12px}
+.doc h3{margin:24px 0 8px}
+.doc p,.doc li{color:#e4dff7}
+.doc p+p{margin-top:12px}
+.doc ul,.doc ol{padding-inline-start:22px;display:grid;gap:6px;margin:10px 0}
+.draft{background:#3a2418;border:1px solid #8a4a32;color:#ffd9c9;border-radius:12px;padding:14px 16px;font-size:15px;margin-bottom:28px}
+mark.fill{background:#5b4a14;color:#ffe9a8;border-radius:4px;padding:0 5px}
+.doc table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+.doc th,.doc td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.doc th{color:var(--gold);font-weight:600}
+.steps{counter-reset:s;list-style:none;padding:0!important}
+.steps li{counter-increment:s;position:relative;padding-inline-start:46px;min-height:34px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--panel2);color:var(--gold);display:grid;place-items:center;font-weight:700;font-size:15px}
+@media(max-width:600px){.doc table{font-size:14px}}
+
+/* Gökyüzü katmanı: sabit yıldızlar + kayan yıldızlar (tüm sayfalar) */
+.gok{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.gok .y1,.gok .y2{position:absolute;inset:0;background-repeat:repeat}
+.gok .y1{background-image:radial-gradient(1px 1px at 23px 41px,#fff9,transparent),radial-gradient(1px 1px at 141px 97px,#fff7,transparent),radial-gradient(1.5px 1.5px at 260px 180px,#ffeec4,transparent),radial-gradient(1px 1px at 77px 230px,#fff6,transparent),radial-gradient(1px 1px at 199px 290px,#cfd8ff,transparent);background-size:320px 320px;opacity:.55}
+.gok .y2{background-image:radial-gradient(1.5px 1.5px at 60px 120px,#fff,transparent),radial-gradient(1px 1px at 300px 40px,#ffe9b0,transparent),radial-gradient(1.5px 1.5px at 420px 330px,#dfe6ff,transparent),radial-gradient(1px 1px at 180px 400px,#fff,transparent);background-size:480px 480px;animation:goz 6s ease-in-out infinite}
+@keyframes goz{50%{opacity:.25}}
+.meteor{position:absolute;top:var(--t);left:var(--l);width:var(--w,150px);height:2px;border-radius:2px;background:linear-gradient(90deg,#fff6dc,rgba(240,210,140,.45) 30%,transparent);opacity:0;transform-origin:0 50%;transform:rotate(145deg);animation:kay var(--d) linear var(--g) infinite;filter:drop-shadow(0 0 4px #f0d28c)}
+@keyframes kay{0%{opacity:0;transform:rotate(145deg) translateX(-20px)}2%{opacity:1}9%{opacity:0;transform:rotate(145deg) translateX(-520px)}100%{opacity:0;transform:rotate(145deg) translateX(-520px)}}
+
+/* Bölümler görünürken yumuşak giriş */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+
+/* Kart ve buton parıltısı */
+.btn.main{box-shadow:0 0 0 rgba(230,189,92,0);transition:box-shadow .3s,transform .2s}
+.btn.main:hover{box-shadow:0 0 28px rgba(230,189,92,.45);transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){.meteor,.gok .y2{display:none}.rv{opacity:1;transform:none}}
