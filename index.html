@@ -28,7 +28,12 @@
 @keyframes parla{50%{opacity:.95;transform:scale(1.8)}}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center}
 .hero p.lead{font-size:19px;color:#ddd6f6;margin:18px 0 28px;max-width:34em}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hqr{display:flex;align-items:center;gap:12px;margin-top:18px;color:var(--muted);font-size:14px;text-decoration:none}
+.hqr span.k{background:#fff;border-radius:12px;padding:6px;display:block;line-height:0}
+.hqr img{width:96px;height:96px;display:block}
+.hqr b{display:block;color:var(--ink);font-size:15px}
+@media(max-width:600px){.hqr{display:none}}
 .hero .note{color:var(--muted);font-size:14px;margin-top:14px}
 .phone{justify-self:center;width:min(100%,330px);background:#060818;border:9px solid #1f2858;border-radius:44px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .phone video{display:block;width:100%;aspect-ratio:886/1920;object-fit:cover}
@@ -51,6 +56,7 @@
 <a class="btn main" href="https://play.google.com/store/apps/details?id=com.astroculus.app" target="_blank" rel="noopener"><span><small>Şimdi</small>Google Play'den indir</span></a>
 <a class="btn ghost" href="#indir"><span><small>Yakında</small>App Store'dan indir</span></a>
 </div>
+<a class="hqr" href="https://play.google.com/store/apps/details?id=com.astroculus.app" target="_blank" rel="noopener"><span class="k"><img src="img/google-play-qr.svg" alt="Google Play karekodu"></span><span><b>Telefonunla okut</b>Kamerayı karekoda tut, Google Play açılsın.</span></a>
 <p style="margin-top:16px"><a href="#hesapla" style="color:var(--gold);font-weight:600">Yükselen burcunu ücretsiz hesapla →</a></p>
 <p class="note">Ücretsiz indir, haritanı hemen çıkar.</p>
 </div>
