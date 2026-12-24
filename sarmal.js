@@ -112,7 +112,7 @@ function panels(){
 }
 // ---- zaman ----
 const LIM=()=>[birth,birth+90*YR],clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
-function slider(){const [a,b]=LIM();box=W===2?[a,b]:[Math.max(a,now-RANGE[W][1]),Math.min(b,now+RANGE[W][1])];const t=$('t');t.min=0;t.max=1000;t.step=1;$('e0').textContent=kisa(box[0]);$('e1').textContent=kisa(box[1]);sync();}
+function slider(){const [a,b]=LIM();box=W===2?[a,b]:W?[Math.max(a,Math.min(now,bugun)-10*YR),Math.min(b,Math.max(now+10*YR,dayOf(Date.UTC(2050,11,31))))]:[Math.max(a,now-YR),Math.min(b,now+YR)];const t=$('t');t.min=0;t.max=1000;t.step=1;$('e0').textContent=kisa(box[0]);$('e1').textContent=kisa(box[1]);sync();}
 function sync(){const t=$('t');if(document.activeElement!==t||play||anim)t.value=1000*(now-box[0])/(box[1]-box[0]);
   const x=dt(now),y=(now-birth)/YR,s=`${x.getUTCDate()} ${AYU[x.getUTCMonth()]} ${x.getUTCFullYear()}`;$('date').textContent=s;t.setAttribute('aria-valuetext',s);
   $('age').textContent=!OZ&&CFG.baslik?CFG.baslik+' haritasına göre':y<.02?'Yolculuğunun ilk günü':`Yolculuğunun ${Math.floor(y)+1}. yılı`+(Math.abs(now-bugun)<1?' · şu an':'');}
