@@ -75,3 +75,6 @@ mark.fill{background:#5b4a14;color:#ffe9a8;border-radius:4px;padding:0 5px}
 .btn.main{box-shadow:0 0 0 rgba(230,189,92,0);transition:box-shadow .3s,transform .2s}
 .btn.main:hover{box-shadow:0 0 28px rgba(230,189,92,.45);transform:translateY(-1px)}
 @media (prefers-reduced-motion:reduce){.meteor,.gok .y2{display:none}.rv{opacity:1;transform:none}}
+
+/* Telefonda üst menü tek satır, yana kayar */
+@media(max-width:760px){html{scroll-padding-top:120px}.top .wrap{gap:0;padding-block:8px 0}.top nav{flex-wrap:nowrap;overflow-x:auto;width:100%;margin:0;gap:0 20px;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}.top nav a{flex:none;white-space:nowrap;padding:10px 0 12px}}
