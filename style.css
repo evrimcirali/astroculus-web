@@ -20,6 +20,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .logo img{width:38px;height:38px;flex:none;border-radius:50%}
 .top nav{display:flex;gap:4px 18px;flex-wrap:wrap;margin-inline-start:auto}
 .top nav a{color:var(--muted);text-decoration:none;font-size:15px;padding:10px 0}
+.top nav a.kat{color:var(--gold);font-weight:600}
 .top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
 
 /* Düğmeler */
