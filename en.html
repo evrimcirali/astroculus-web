@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astroculus: your birth chart in 3D</title>
+<meta name="description" content="Tilt your birth chart, follow the planets since the day you were born, and see when they reach your chart. Free on Google Play for Android.">
+<meta property="og:title" content="Your birth chart in 3D">
+<meta property="og:description" content="Tilt it, spin it, and see when the planets reach your chart. Free on Google Play.">
+<meta property="og:image" content="https://astroculus.com.tr/img/en-spiral.jpg">
+<meta property="og:url" content="https://astroculus.com.tr/en.html">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/logo-96.png">
+<style>
+.hero{display:grid;grid-template-columns:1fr minmax(0,520px);gap:clamp(16px,5vw,72px);align-items:center;padding-block:clamp(20px,4vw,56px)}
+.hero p{font-size:20px;color:#ddd6f6;margin-top:16px;max-width:28em}
+.hero video{display:block;width:100%;height:auto}
+.get{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:12px 28px;margin-top:24px;border-radius:14px;background:var(--accent);color:#24110b;font-weight:700;font-size:19px;text-decoration:none}
+.get:hover{background:var(--gold)}
+.note{font-size:15px!important;color:var(--muted)!important;margin-top:12px!important}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(28px,5vw,64px);padding-block:clamp(36px,6vw,72px)}
+.two img{display:block;width:100%;height:auto;border-radius:20px}
+.two h2{margin:22px 0 8px;font-size:clamp(25px,3vw,32px)}.two p{color:#ddd6f6;max-width:32em}
+.more{background:var(--panel);padding-block:clamp(40px,6vw,72px)}
+.more ul{margin:20px 0 0;padding-left:20px;display:grid;gap:10px;color:#ddd6f6;max-width:40em}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:18px}.hero .v{order:-1;max-width:255px;margin:0 auto}.hero .x{text-align:center}.hero p{margin-inline:auto;font-size:18px}.get{width:100%}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><span class="logo"><img src="img/logo-96.png" alt="" width="38" height="38">ASTROCULUS</span></div></header>
+<main>
+<section class="wrap hero">
+<div class=.x"><h1>Your birth chart in 3D</h1>
+<p>Tilt it, spin it, and follow the planets from the day you were born. See the dates they reach your chart in 2027.</p>
+<a class="get" href="https://play.google.com/store/apps/details?id=com.astroculus.app&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den_page">Get it free on Google Play</a>
+<p class="note">For Android. In English and Turkish. Optional PRO subscription.</p></div>
+<div class="v"><video src="video/en-spiral.mp4" poster="img/en-spiral.jpg" width="640" height="758" autoplay muted loop playsinline aria-label="A birth chart turning in 3D, with the paths of the planets rising around it"></video></div>
+</section>
+<section class="wrap two">
+<div><img src="img/en-flat.jpg" alt="A flat birth chart wheel with planets, houses and aspects" width="720" height="886" loading="lazy"><h2>Start with your chart</h2><p>Enter your birth date, time and place to see your planets, houses and rising sign.</p></div>
+<div><img src="img/en-2027.jpg" alt="The 3D chart with a card reading 27 November 2027, Jupiter conjunct your Moon" width="720" height="886" loading="lazy"><h2>See what comes next</h2><p>Transit dates are open to everyone. Full readings of your chart are part of PRO.</p></div>
+</section>
+<section class="more"><div class="wrap"><h2>Also in the app</h2>
+<ul><li>Synastry, composite and Davison charts for relationships</li><li>Solar and lunar returns, progressions and draconic charts</li><li>Astrocartography: your planetary lines on a world map</li><li>Moon phase, void-of-course times and eclipses</li></ul>
+<a class="get" href="https://play.google.com/store/apps/details?id=com.astroculus.app&amp;hl=en&amp;referrer=utm_source%3Dsite%26utm_medium%3Den_page">Get it free on Google Play</a></div></section>
+</main>
+<footer><div class="wrap"><p class="copy">The chart shown is an example. Astroculus is for entertainment and self-discovery; it is not medical, legal or financial advice. © 2026 Astroculus · <a href="index.html" hreflang="tr">Türkçe site</a> · <a href="gizlilik.html" hreflang="tr">Privacy policy (Turkish)</a> · <a href="mailto:evrimcirali81@gmail.com">Contact</a></p></div></footer>
+</body>
+</html>
